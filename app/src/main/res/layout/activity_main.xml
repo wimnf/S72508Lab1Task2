@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="16dp"
     android:background="#F0F8FF">
 
+    <!-- Header -->
     <TextView
         android:id="@+id/textHeader"
         android:layout_width="match_parent"
@@ -18,11 +18,12 @@
         android:background="@color/purple_700"
         android:textColor="@color/white" />
 
+    <!-- Profile Card -->
     <LinearLayout
         android:id="@+id/cardProfile"
         android:layout_width="match_parent"
         android:layout_height="100dp"
-        android:layout_below="@+id/textHeader"
+        android:layout_below="@id/textHeader"
         android:layout_marginTop="16dp"
         android:orientation="horizontal"
         android:background="@color/white"
@@ -67,11 +68,12 @@
 
     </LinearLayout>
 
+    <!-- Stats Card 1 -->
     <LinearLayout
         android:id="@+id/cardStats1"
         android:layout_width="150dp"
         android:layout_height="120dp"
-        android:layout_below="@+id/cardProfile"
+        android:layout_below="@id/cardProfile"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="8dp"
         android:orientation="vertical"
@@ -94,14 +96,16 @@
             android:text="Mesej"
             android:textSize="14sp"
             android:layout_marginTop="8dp" />
+
     </LinearLayout>
 
+    <!-- Stats Card 2 -->
     <LinearLayout
         android:id="@+id/cardStats2"
         android:layout_width="150dp"
         android:layout_height="120dp"
-        android:layout_below="@+id/cardProfile"
-        android:layout_toEndOf="@+id/cardStats1"
+        android:layout_below="@id/cardProfile"
+        android:layout_toEndOf="@id/cardStats1"
         android:layout_marginTop="16dp"
         android:layout_marginStart="8dp"
         android:orientation="vertical"
@@ -124,6 +128,53 @@
             android:text="Notifikasi"
             android:textSize="14sp"
             android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+    <!-- Floating Action Button -->
+    <ImageView
+        android:id="@+id/fabMain"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_alignParentEnd="true"
+        android:layout_above="@id/bottomNav"
+        android:layout_marginBottom="16dp"
+        android:layout_marginEnd="24dp"
+        android:src="@drawable/ic_add"
+        android:background="@drawable/fab_background"
+        android:elevation="8dp" />
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:elevation="8dp">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Home"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Profile"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Settings"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
     </LinearLayout>
 
 </RelativeLayout>
